@@ -17,3 +17,7 @@ export async function POST(req: Request) {
     on conflict (listened_at, title, source_app) do nothing`;
   return Response.json({ ok: true });
 }
+
+export async function GET() {
+  return Response.json({ status: "listen endpoint is alive" });
+}
